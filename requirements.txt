@@ -1,3 +1,1 @@
-python
-LLM(Large language model)
 streamlit
